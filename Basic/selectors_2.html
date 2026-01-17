@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #212121;
+            color: aliceblue;
+        }
+
+        h1:hover{
+            background-color: orange;
+        }
+
+        button:hover{
+            background-color: #3d3d3d;
+            padding: 5px;
+        }
+
+        /*div:first-child: div ke first block me changes kerna ha*/
+        div:first-child{
+            background-color: #fff;
+            color: #3d3d3d;
+        }
+       
+        /*div:nth-child(2n): div ke n number of block me changes kerna ha */
+        div:nth-child(2n){
+            background-color: #13e486;
+            color: #3d3d3d;
+        }
+         
+        /*h1::after: write some content after h1 heading*/
+        h1::after{
+            content:"After content!";
+            color: #a70909
+        }
+
+        /*h1::after: write some content before h1 heading*/
+        h1::before{
+            content:"before content!";
+            color: #a70909
+        }
+
+        p::first-letter{
+            background-color: #a70909;
+            font-size: 80px;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Lorem ipsum dolor sit amet.</h1>
+    <input disabled type ="checkbox" name="" id="">
+    <button>Submit</button>
+
+    <h1>hover</h1>
+    <button>Focus</button>
+    <input type="text" required="True"/>
+    <input type="checkbox"/>
+    <input type="text" disabled="True"/>
+    <div>
+        <div>one</div>
+        <div>Two</div>
+        <div>Three</div>
+    </div>
+
+    <h1>Pseudo Lorem ipsum dolor sit.</h1>
+    <h2>First letter selector</h2>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, necessitatibus.
+    </p>
+</body>
+</html>
